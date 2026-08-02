@@ -31,7 +31,6 @@
 🌏 *Passionate about building scalable AI-driven & data-intensive software solutions*
 
 </div>
-
 <hr style="border: none; height: 3px; background: linear-gradient(to right, #b91c1c, #d97706, #2563eb); margin: 20px 0;" />
 
 <h2 align="center">💡 Current Focus</h2>
